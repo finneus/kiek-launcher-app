@@ -1,0 +1,7 @@
+{
+  "versionCode": 200,
+  "versionName": "0.2.0",
+  "file": "Kiek-Launcher-0.2.0.apk",
+  "sha256": "4a0f01464f6820e7342adf1b1311915b7968def92e0b29fc159361ffe311c4d0",
+  "notes": "• Schnellmenü neben den Einstellungen: Standby, Neustart, Schlaftimer, Ton, Netzwerk, Bluetooth\n• Updates direkt auf dem Fernseher, mit Prüfsumme und Signaturprüfung durch Android\n• Auf Wunsch: Reihe „Zuletzt geöffnet“, abends dunklerer Hintergrund, Leiste nur bei Bedarf\n• Schriftgröße in vier Stufen, Abstand der Kacheln, letzte Reihe zentrieren\n• VPN bei den Statussymbolen"
+}
