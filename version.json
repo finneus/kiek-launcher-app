@@ -1,7 +1,7 @@
 {
-  "versionCode": 400,
-  "versionName": "0.4.0",
-  "file": "Kiek-Launcher-0.4.0.apk",
-  "sha256": "c193ab3906ad4bc712998bb09b8abbfc9b0ee6d7d759b88d1513a9cbb67c6c9e",
-  "notes": "• Fünf neue Navigationstöne: Bambus, Klick, Glas, Hafen und Retro\n• Ab Werk klingt jetzt Holz statt Sanft. Wer selbst einen Ton gewählt hat, behält ihn."
+  "versionCode": 500,
+  "versionName": "0.5.0",
+  "file": "Kiek-Launcher-0.5.0.apk",
+  "sha256": "54ff4b03c9782ccfcd3327fdef829fe53850f52c9c01a71384ad6ae5bea2b981",
+  "notes": "• Kiek als Startbildschirm: Schalter unter „Einstellungen, Startbildschirm“, ab Werk aus. Kiek erscheint dann bei der Home-Taste, nach einem Neustart und nach einem Update von selbst.\n• Hinweise, falls dafür noch eine Freigabe fehlt oder ein anderer Launcher stört\n• Notbremse: Nach einem Absturz kommt Kiek von selbst zurück. Stürzt es zweimal kurz hintereinander ab, bleibt der Werks-Startbildschirm stehen.\n• Suche in „Alle Apps“. Sie verzeiht Groß- und Kleinschreibung, Umlaute, Leer- und Sonderzeichen.\n• Schnellerer Start: Der Hintergrundverlauf ist etwa dreimal so schnell berechnet, und die Bedienung hat Vorrang vor Arbeiten im Hintergrund."
 }
