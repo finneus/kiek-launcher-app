@@ -1,7 +1,7 @@
 {
-  "versionCode": 600,
-  "versionName": "0.6.0",
-  "file": "Kiek-Launcher-0.6.0.apk",
-  "sha256": "d4ac42e4fd0de111f5c16b0368a06d1a5949d33e509e48f4f6d44e681a8119df",
-  "notes": "• Automatische Sicherung vor jedem Update. Zurück geht es unter „Sichern, Stand vor dem letzten Update“.\n• Die Kacheln sind nach dem Start sofort da: Kiek merkt sich Apps und Bilder und liest nur noch, was sich geändert hat.\n• Weniger Rechenarbeit: Fertig gezeichnete Kacheln werden wiederverwendet, verdeckte Seiten nicht mehr mitgebaut. „Alle Apps“ baut sich im Test etwa achtmal so schnell auf, die Startseite gut doppelt so schnell.\n• Vor dem Einlesen einer Sicherung fragt Kiek nach und nennt deren Datum.\n• Unter Downloads liegt nur noch eine Sicherung, sie wird jedes Mal ersetzt."
+  "versionCode": 601,
+  "versionName": "0.6.1",
+  "file": "Kiek-Launcher-0.6.1.apk",
+  "sha256": "a3ca9fd797fa65ed5229691bda08eb1fb93de9195df67faab5cedb973502f2db",
+  "notes": "• Eigene Kacheln für Apple TV, JustWatch und Spotify: Logo links, Name rechts, dunkler Grund. Eine farbige Variante gibt es auch.\n• Disney+: Der Bogen spannt sich jetzt mit Abstand über den Schriftzug, statt ihn zu berühren."
 }
