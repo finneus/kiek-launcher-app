@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "0.2.0",
-  "file": "Kiek-Launcher-0.2.0.apk",
-  "sha256": "4a0f01464f6820e7342adf1b1311915b7968def92e0b29fc159361ffe311c4d0",
-  "notes": "• Schnellmenü neben den Einstellungen: Standby, Neustart, Schlaftimer, Ton, Netzwerk, Bluetooth\n• Updates direkt auf dem Fernseher, mit Prüfsumme und Signaturprüfung durch Android\n• Auf Wunsch: Reihe „Zuletzt geöffnet“, abends dunklerer Hintergrund, Leiste nur bei Bedarf\n• Schriftgröße in vier Stufen, Abstand der Kacheln, letzte Reihe zentrieren\n• VPN bei den Statussymbolen"
+  "versionCode": 300,
+  "versionName": "0.3.0",
+  "file": "Kiek-Launcher-0.3.0.apk",
+  "sha256": "f563fc6305dd1a831c8f964c190389faef93632c5ede881b40eb4ae13ea5bd80",
+  "notes": "• Benachrichtigungen: Eine Glocke mit Anzahl erscheint in der Leiste, solange es Meldungen gibt. Sie lassen sich lesen, öffnen, einzeln oder alle entfernen. Nichts poppt auf, Dauermeldungen und laufende Musik bleiben außen vor.\n• Einstellung zum Abschalten unter „Leiste und Musik“\n• Die Auswahl in der oberen Leiste sprang weiter, wenn ein Knopf hinzukam oder wegfiel."
 }
