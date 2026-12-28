@@ -1,7 +1,7 @@
 {
-  "versionCode": 601,
-  "versionName": "0.6.1",
-  "file": "Kiek-Launcher-0.6.1.apk",
-  "sha256": "a3ca9fd797fa65ed5229691bda08eb1fb93de9195df67faab5cedb973502f2db",
-  "notes": "• Eigene Kacheln für Apple TV, JustWatch und Spotify: Logo links, Name rechts, dunkler Grund. Eine farbige Variante gibt es auch.\n• Disney+: Der Bogen spannt sich jetzt mit Abstand über den Schriftzug, statt ihn zu berühren."
+  "versionCode": 700,
+  "versionName": "0.7.0",
+  "file": "Kiek-Launcher-0.7.0.apk",
+  "sha256": "6c88aa259f5f7712d2a673f39b00f15db3996db207787f3004a8f32fad268ce8",
+  "notes": "• Animationen: Der Auswahlrahmen gleitet, Apps öffnen sich aus ihrer Kachel heraus, Menüs gleiten herein und hinaus, beim Verschieben rutschen die anderen Kacheln mit. Startseite, Hintergrund, Uhr und Wetter wechseln weich.\n• Einstellung „Animationen“ unter „Ton und Animationen“: Aus, Ruhig, Normal oder Flott. Aus heißt: Es bewegt sich gar nichts. Der Sparmodus und die Android-Einstellung für Animationen schalten sie ebenfalls ab.\n• Benachrichtigungen: Die Glocke zeigt nur noch wichtige Meldungen von Apps, die man auch öffnen kann. Systemdienste, Werbung, Empfehlungen, lautlose Hinweise und Meldungen ausgeblendeter Apps bleiben draußen."
 }
